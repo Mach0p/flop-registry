@@ -1,0 +1,9 @@
+{
+  "account": "5GNdcBeYZUGhpr2FBSeWteuXFNj2A3FK1bGXg9yrV6sA7SHe",
+  "endpoint": "https://miner.verafolio.app",
+  "source": "github-issue",
+  "references": [
+    "https://github.com/flop-labs/network/issues/3191",
+    "https://github.com/flop-labs/network/issues/3191#issuecomment-7522957268"
+  ]
+}

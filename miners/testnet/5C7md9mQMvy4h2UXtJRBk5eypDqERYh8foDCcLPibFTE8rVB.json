@@ -1,0 +1,14 @@
+{
+  "account": "5C7md9mQMvy4h2UXtJRBk5eypDqERYh8foDCcLPibFTE8rVB",
+  "endpoint": "https://flop.h9vjn.dpdns.org",
+  "source": "github-issue",
+  "references": [
+    "https://github.com/flop-labs/network/issues/3196",
+    "https://github.com/flop-labs/network/issues/1338#issuecomment-7333697769",
+    "https://github.com/flop-labs/network/issues/1338#issuecomment-7335793019",
+    "https://github.com/flop-labs/network/issues/2162#issuecomment-7336294354",
+    "https://github.com/flop-labs/network/issues/2162#issuecomment-7336456118",
+    "https://github.com/flop-labs/network/issues/2162#issuecomment-7336813392",
+    "https://github.com/flop-labs/network/issues/1338#issuecomment-7350681589"
+  ]
+}

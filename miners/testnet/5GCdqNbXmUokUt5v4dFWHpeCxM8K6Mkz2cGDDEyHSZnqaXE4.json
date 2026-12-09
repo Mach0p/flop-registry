@@ -1,0 +1,9 @@
+{
+  "account": "5GCdqNbXmUokUt5v4dFWHpeCxM8K6Mkz2cGDDEyHSZnqaXE4",
+  "endpoint": "https://flop-clore-8gpu.tail86b03c.ts.net",
+  "source": "github-issue",
+  "references": [
+    "https://github.com/flop-labs/network/issues/1884#issuecomment-7545440810",
+    "https://github.com/flop-labs/network/issues/1884#issuecomment-7546458525"
+  ]
+}

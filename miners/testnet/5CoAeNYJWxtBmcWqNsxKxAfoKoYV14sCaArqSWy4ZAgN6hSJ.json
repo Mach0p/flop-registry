@@ -1,0 +1,9 @@
+{
+  "account": "5CoAeNYJWxtBmcWqNsxKxAfoKoYV14sCaArqSWy4ZAgN6hSJ",
+  "endpoint": "https://m2.flop.fyi",
+  "source": "github-issue",
+  "references": [
+    "https://github.com/flop-labs/network/issues/3169",
+    "https://github.com/flop-labs/network/issues/3166#issuecomment-7500073493"
+  ]
+}

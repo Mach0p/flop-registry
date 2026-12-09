@@ -1,0 +1,8 @@
+{
+  "account": "5CLdzCxTou7iquC5fEmVkhkLyv49iCvYxYZ7cq6v8uGmkSLp",
+  "endpoint": "https://m1.103-69-97-212.sslip.io",
+  "source": "scan",
+  "references": [
+    "https://github.com/Firstset/flop-registry/pull/23"
+  ]
+}

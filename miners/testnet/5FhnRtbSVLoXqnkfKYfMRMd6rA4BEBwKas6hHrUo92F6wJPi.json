@@ -1,0 +1,8 @@
+{
+  "account": "5FhnRtbSVLoXqnkfKYfMRMd6rA4BEBwKas6hHrUo92F6wJPi",
+  "endpoint": "https://top-miner.duckdns.org",
+  "source": "scan",
+  "references": [
+    "https://github.com/Firstset/flop-registry/pull/23"
+  ]
+}

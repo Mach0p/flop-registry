@@ -1,0 +1,9 @@
+{
+  "account": "5HVwE6CrTCxeVM7TokfNTwXfnLNRP37XHoT9v9RdbUCVr2wP",
+  "endpoint": "https://botflopca01.dpdns.org",
+  "source": "github-issue",
+  "references": [
+    "https://github.com/flop-labs/network/issues/2517",
+    "https://github.com/flop-labs/network/issues/2162#issuecomment-7338731505"
+  ]
+}
